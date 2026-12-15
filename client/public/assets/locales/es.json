@@ -45,7 +45,7 @@
       "ookla_license": "He leído y acepto <Eula>el CLUF</Eula>, la <GDPR>política de privacidad</GDPR> y las <TOS>condiciones de servicio</TOS> de Ookla.",
       "ookla_notice": "Al usar Ookla, aceptas sus <Eula>EULA</Eula>, <GDPR>política de privacidad</GDPR> y <TOS>condiciones de servicio</TOS>.",
       "ookla_desc": "Proveedor popular con red global de servidores",
-      "libre_desc": "Pruebas veloces autohostables de código abierto",
+      "libre_desc": "Pruebas veloces autoalojable de código abierto",
       "cloudflare_desc": "Pruebas rápidas basadas en CDN"
     }
   },
@@ -258,8 +258,8 @@
     "minutes": "{{minutes}} minutos",
     "hour": "1 hora",
     "hours": "{{hours}} hora",
-    "day": "1 day",
-    "days": "{{days}} days",
+    "day": "1 día",
+    "days": "{{days}} día(s)",
     "on": "En",
     "at": "A las"
   },
