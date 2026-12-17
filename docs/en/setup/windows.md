@@ -46,6 +46,8 @@ This process installs the latest development version of MySpeed. Errors may occu
 3. Install dependencies and build
    ```powershell
    bun install
+   bun run generate-migrations
+   bun run generate-integrations
    cd client && npm install && npm run build && cd .. && move client\build build
    ```
 
