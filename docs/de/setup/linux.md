@@ -102,6 +102,9 @@ git clone https://github.com/gnmyt/myspeed.git . #(4)
 
 bun install #(5)
 
+bun run generate-migrations #(5)
+bun run generate-integrations
+
 cd client && npm install && npm run build && cd .. && mv client/build . #(6)
 
 bun run server/index.js #(7)
@@ -111,7 +114,7 @@ bun run server/index.js #(7)
 2. Dieser Schritt installiert die Bun Runtime.
 3. Erstelle nun den Ordner, in welchen du MySpeed installieren möchtest. In diesem Fall ist das der Ordner `/opt/myspeed`.
 4. Klone nun das MySpeed Repository, um Zugriff auf den Code zu erhalten.
-5. Installiere nun alle Abhängigkeiten des Servers.
+5. Installiere die Server-Abhängigkeiten und erzeuge die Migrations- und Integrationslisten.
 6. Jetzt kompilierst du die Oberfläche von MySpeed und verschiebst sie in den Ordner wo MySpeed sie lesen kann.
 7. Jetzt wird MySpeed gestartet. MySpeed ist nun unter dem Port 5216 erreichbar.
    Wenn du planst, MySpeed im Hintergrund laufen zu lassen, dann schau dir den Guide dafür unten an.
