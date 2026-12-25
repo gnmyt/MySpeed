@@ -17,7 +17,7 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.8",
-    "sass": "^2.2.0"
+    "sass": "^2.3.0"
   },
   "devDependencies": {
     "@types/react": "^19.3.4",
