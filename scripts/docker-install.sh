@@ -40,8 +40,14 @@ volumes:
   myspeed:
 EOF
 
+if docker compose version &> /dev/null; then
+    COMPOSE_COMMAND="docker compose"
+else
+    COMPOSE_COMMAND="docker-compose"
+fi
+
 echo -e "${GREEN}Starting MySpeed Docker container...${NORMAL}"
-cd "$INSTALLATION_PATH" && docker compose up -d
+cd "$INSTALLATION_PATH" && $COMPOSE_COMMAND up -d
 
 if [ $? -eq 0 ]; then
     echo -e "${GREEN}MySpeed Docker container started successfully.${NORMAL}"
