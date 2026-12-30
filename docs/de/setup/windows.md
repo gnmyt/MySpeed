@@ -46,6 +46,8 @@ Dieser Prozess installiert die neueste Entwicklungsversion von MySpeed. Fehler k
 3. Abhängigkeiten installieren und bauen
    ```powershell
    bun install
+   bun run generate-migrations
+   bun run generate-integrations
    cd client && npm install && npm run build && cd .. && move client\build build
    ```
 
